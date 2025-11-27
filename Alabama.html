@@ -1,13 +1,13 @@
 <!DOCTYPE html><html lang="en"><head><meta name="x-poe-datastore-behavior" content="local_only"><meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://code.jquery.com https://unpkg.com https://d3js.org https://threejs.org https://cdn.plot.ly https://stackpath.bootstrapcdn.com https://maps.googleapis.com https://cdn.tailwindcss.com https://ajax.googleapis.com https://kit.fontawesome.com https://cdn.datatables.net https://maxcdn.bootstrapcdn.com https://code.highcharts.com https://tako-static-assets-production.s3.amazonaws.com https://www.youtube.com https://fonts.googleapis.com https://fonts.gstatic.com https://pfst.cf2.poecdn.net https://puc.poecdn.net https://i.imgur.com https://wikimedia.org https://*.icons8.com https://*.giphy.com https://picsum.photos https://images.unsplash.com; frame-src 'self' https://www.youtube.com https://trytako.com; child-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Alabama Directory of Employment Discrimination and ADA Lawyers, compiled by Stigma On The Clock for informational purposes to support workplace advocacy.">
+    <meta name="description" content="Directory of Employment Discrimination Lawyers in Alabama, compiled by Stigma On The Clock for informational purposes to support workplace advocacy.">
     <meta name="keywords" content="ADA lawyers, employment discrimination, Alabama lawyers, workplace advocacy, neurodivergent rights">
     <meta name="author" content="Stigma On The Clock">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://stigmaontheclock.com/alabama-ada-lawyers">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap">
-    <title>Alabama Directory of Employment Discrimination and ADA Lawyers</title>
+    <title>Directory of Employment Discrimination Lawyers</title>
     <style>
         /* Merged Styles from Original */
         body {
@@ -33,9 +33,16 @@
             margin: 0;
         }
 
-        header p {
+        header .state-name {
             color: white;
-            margin-top: 10px;
+            font-size: 1.5em;
+            margin: 10px 0 5px;
+        }
+
+        header .compiled-note {
+            color: white;
+            font-style: italic;
+            margin-top: 0;
         }
 
         .disclaimer {
@@ -50,6 +57,7 @@
         .disclaimer h2 {
             font-size: 1.1em;
             margin-bottom: 10px;
+            color: #7ac650; /* Same color as lawyer names */
         }
 
         .lawyer-list {
@@ -64,19 +72,6 @@
             border-radius: 8px;
             padding: 14px;
             box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-            transition: background-color 0.3s ease, color 0.3s ease;
-        }
-
-        .lawyer-card:hover {
-            background-color: #f9b57a; /* Lighter shade of #f6873e from original */
-            color: white;
-        }
-
-        .lawyer-card:hover h3,
-        .lawyer-card:hover p,
-        .lawyer-card:hover strong,
-        .lawyer-card:hover a {
-            color: white;
         }
 
         .lawyer-card h3 {
@@ -104,7 +99,7 @@
         }
 
         .contact-form h2 {
-            color: #000; /* Black color for the heading */
+            color: #7ac650; /* Green color */
         }
 
         .contact-form label {
@@ -154,11 +149,6 @@
             text-decoration: underline;
         }
 
-        /* Specific style for "Lawyer Listings" heading */
-        section:not(.disclaimer):not(.contact-form) h2 {
-            color: white;
-        }
-
         /* Responsive Design (Adapted from Original) */
         @media (max-width: 600px) {
             .container {
@@ -195,10 +185,6 @@
                 color: #333;
             }
 
-            .lawyer-card:hover p::before {
-                color: white;
-            }
-
             header {
                 padding: 10px;
             }
@@ -216,8 +202,9 @@
 <script src="https://puc.poecdn.net/authenticated_preview_page/syncedState.3f7572448765332f3047.js"></script></head>
 <body>
     <header>
-        <h1>Alabama Directory of Employment Discrimination and ADA Lawyers</h1>
-        <p>Compiled as a Free Informational Resource for Disability Peer Advocacy</p>
+        <h1>Directory of Employment Discrimination Lawyers</h1>
+        <p class="state-name">Alabama</p>
+        <p class="compiled-note"><i>Compiled as a free informational resource for peer advocacy by Stigma On The Clock</i></p>
     </header>
 
     <div class="container">
@@ -234,7 +221,6 @@
         </section>
 
         <section>
-            <h2>Lawyer Listings</h2>
             <div class="lawyer-list">
                 <div class="lawyer-card">
                     <h3>Kira Fonteneau</h3>
@@ -245,7 +231,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> Disability discrimination, racial/gender bias, wrongful termination, FMLA violations</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> Avvo 10/10 rating; Super Lawyers Rising Star; Former president of the Birmingham Bar Association</p>
                     <p data-label="Experience:"><strong>Experience:</strong> N/A</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Clients describe her as a relentless fighter in discrimination suits, with determined tactics that have led to significant settlements against large employers. Known for taking on tough ADA cases and not backing down in court. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Clients describe her as a relentless fighter in discrimination suits, with determined tactics that have led to significant settlements against large employers. Known for taking on tough ADA cases and not backing down in court. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -257,7 +243,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> ADA claims, retaliation, hostile work environments tied to disabilities</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> High Avvo ratings; Recognized by Best Lawyers in America</p>
                     <p data-label="Experience:"><strong>Experience:</strong> N/A</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Praised for his determined aggression in litigation, including multimillion-dollar verdicts in employment discrimination. He's tenacious in disability accommodation claims and has a rep for dismantling employer defenses. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Praised for his determined aggression in litigation, including multimillion-dollar verdicts in employment discrimination. He's tenacious in disability accommodation claims and has a rep for dismantling employer defenses. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -269,7 +255,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> Employment discrimination, disability rights, wage disputes</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> Super Lawyers Top Rated; Firm has won over $1 billion in recoveries</p>
                     <p data-label="Experience:"><strong>Experience:</strong> Over 30 years</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Part of a firm known for vigorous civil rights litigation; he's secured huge wins in class-action disability discrimination cases. Clients call him a fierce advocate for his no-holds-barred approach against corporations. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Part of a firm known for vigorous civil rights litigation; he's secured huge wins in class-action disability discrimination cases. Clients call him a fierce advocate for his no-holds-barred approach against corporations. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -281,7 +267,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> Disability accommodations, pregnancy discrimination, EEOC filings</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> Avvo 9.9 rating; Active in Alabama Trial Lawyers Association</p>
                     <p data-label="Experience:"><strong>Experience:</strong> N/A</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Described as a determined advocate in negotiations and trials, with a track record of vigorous advocacy in ADA and intersectional discrimination cases (e.g., disability + race). She's won appeals and is praised for her fighting spirit. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Described as a determined advocate in negotiations and trials, with a track record of vigorous advocacy in ADA and intersectional discrimination cases (e.g., disability + race). She's won appeals and is praised for her fighting spirit. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -293,7 +279,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> Civil rights, disability discrimination, whistleblower retaliation</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> Super Lawyers recognition; Former U.S. Attorney candidate</p>
                     <p data-label="Experience:"><strong>Experience:</strong> 40+ years</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> A veteran litigator known for determined tenacity in high-profile discrimination suits, including disability claims against state agencies. He's vigorous in court and has a history of multimillion-dollar settlements. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> A veteran litigator known for determined tenacity in high-profile discrimination suits, including disability claims against state agencies. He's vigorous in court and has a history of multimillion-dollar settlements. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -305,7 +291,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> Employment discrimination, disability accommodations, hostile environments</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> High client reviews on Avvo; Member of National Employment Lawyers Association</p>
                     <p data-label="Experience:"><strong>Experience:</strong> N/A</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Clients highlight her determined persistence in fighting for disability rights, often taking on government employers with relentless strategies. Known for high settlements in FMLA and ADA violation cases. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Clients highlight her determined persistence in fighting for disability rights, often taking on government employers with relentless strategies. Known for high settlements in FMLA and ADA violation cases. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -317,7 +303,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> ADA claims, wrongful termination, retaliation</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> Super Lawyers selectee</p>
                     <p data-label="Experience:"><strong>Experience:</strong> 25+ years</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Recognized for vigorous representation in employment cases, including disability discrimination. He's tenacious in trials and has a rep for determined negotiations leading to favorable outcomes. Note: Firm handles some plaintiff work, but confirm. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Recognized for vigorous representation in employment cases, including disability discrimination. He's tenacious in trials and has a rep for determined negotiations leading to favorable outcomes. Note: Firm handles some plaintiff work, but confirm. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -329,7 +315,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> Disability rights, employment discrimination, class actions</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> High Avvo ratings; Firm has national recognition for tenacious advocacy</p>
                     <p data-label="Experience:"><strong>Experience:</strong> N/A</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> From a firm famous for vigorous litigation (founded by Johnnie Cochran), he's known for determined tactics in discrimination suits, including disability-related civil rights violations. Secured large verdicts against corporations. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> From a firm famous for vigorous litigation (founded by Johnnie Cochran), he's known for determined tactics in discrimination suits, including disability-related civil rights violations. Secured large verdicts against corporations. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -341,7 +327,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> Intersectional discrimination (disability + gender/race), FMLA</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> Super Lawyers Rising Star; Strong testimonials for relentlessness</p>
                     <p data-label="Experience:"><strong>Experience:</strong> N/A</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> A fierce advocate in disability and employment law, often called a determined pursuer of justice in ADA failure-to-accommodate cases. Won significant appeals and settlements. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> A fierce advocate in disability and employment law, often called a determined pursuer of justice in ADA failure-to-accommodate cases. Won significant appeals and settlements. <i>Based on public reviews.</i></p>
                 </div>
 
                 <div class="lawyer-card">
@@ -353,7 +339,7 @@
                     <p data-label="Focus Areas:"><strong>Focus Areas:</strong> Wrongful termination, disability accommodations, retaliation</p>
                     <p data-label="Ratings and Awards:"><strong>Ratings and Awards:</strong> Best Lawyers in America; Firm emphasizes "fighting for the little guy"</p>
                     <p data-label="Experience:"><strong>Experience:</strong> N/A</p>
-                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Firm is renowned for vigorous trial work in civil rights and employment cases, including disability discrimination. Marsh has a reputation for determined multimillion-dollar wins and not shying from big fights. (Based on public reviews)</p>
+                    <p data-label="Additional Notes:"><strong>Additional Notes:</strong> Firm is renowned for vigorous trial work in civil rights and employment cases, including disability discrimination. Marsh has a reputation for determined multimillion-dollar wins and not shying from big fights. <i>Based on public reviews.</i></p>
                 </div>
             </div>
         </section>
@@ -372,12 +358,12 @@
 
                 <button type="submit">Submit</button>
             </form>
-            <p>Privacy Note: Submissions are used only for directory updates and comply with relevant privacy laws. Email: hello@stigmaontheclock.com for direct inquiries.</p>
+            <p><i>Submissions are used only for directory updates and comply with relevant privacy laws. If any attorney wishes to update or remove their information, please contact <a href="mailto:hello@stigmaontheclock.com">hello@stigmaontheclock.com</a> and I will promptly accommodate your request.</i></p>
         </section>
 
         <footer>
-            <p>© 2025 Stigma On The Clock. All Rights Reserved. This is a non-monetized resource for disability peer advocacy.</p>
-            <p>Visit our main site for more workplace advocacy resources: <a href="https://stigmaontheclock.com">Stigma On The Clock</a></p>
+            <p>© 2025 Stigma On The Clock. All Rights Reserved. This is a non-monetized resource for advocacy purposes.</p>
+            <p>Visit my main site for more workplace advocacy resources: <a href="https://stigmaontheclock.com">Stigma On The Clock</a></p>
         </footer>
     </div>
 
